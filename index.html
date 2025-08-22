@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURIELLE</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+    .card {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+   
+    .card-img-top {
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+      height: 200px;
+      object-fit: cover;
+    }
+    .btn-cart {
+      background-color: rgb(80, 197, 226);
+      color: #fff;
+      font-weight: bold;
+      border-radius: 25px;
+      width: 100%;
+    }
+    .btn-cart:hover {
+      background-color: #00c4cc;
+    }
+    .badge-new {
+      background-color: #3ad3d8;
+      font-size: 0.75rem;
+      margin-bottom: 5px;
+    }
+/* offers */
+    .offer-section {
+      margin: 40px auto;
+      text-align: center;
+    }
+    .offer-card {
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .offer-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 30px;
+    }
+    .offer-left h5 {
+      font-weight: 600;
+    }
+    .offer-left p {
+      font-size: 16px;
+      margin: 15px 0;
+    }
+    .offer-btn {
+      background-color: #00c4cc;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-weight: 600;
+      width: 100%;
+      border-radius: 5px;
+    }
+    .offer-btn:hover {
+      background-color: #3ad3d8;
+    }
+    .offer-right img {
+      width: 100%;
+      height: auto;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand w-5 text-primary text-opacity-75 fs-1" href="#story">AURIELLE</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-primary text-opacity-50 fs-4" aria-current="page" href="#shop">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-primary text-opacity-50 fs-4" aria-current="page" href="#offer">Offers</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-primary text-opacity-50 fs-4" href="#skinType" role="button" data-bs-toggle="dropdown" aria-current="false">
+            Skin Type
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#dry">Dry</a></li>
+            <li><a class="dropdown-item" href="#oily">Oily</a></li>
+            <li><a class="dropdown-item" href="#combination">Combination</a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="container search-container">
+  <div class="input-group mt-3 mb-3">
+    <input type="text" class="form-control search-box " placeholder="What are you looking for ?">
+    <span class="input-group-text bg-white border-0 border-bottom border-2 border-primary">
+      <button type="button" class="btn">Search</button>
+    </span>
+  </div>
+</div>
+    </div>
+  </div>
+</nav>
+<!-- home -->
+ <section id="home">
+ <div class="d-flex justify-content-center align-items-center me-2 ms-2" style="height:400px; background:url('./images/home\ image.jpeg') no-repeat center/cover;">
+  <h2 class="text-primary fw-bold fs-1 mt-1" style="--bs-text-opacity: .5;">AURIELLE</h2>
+  <br>
+  <p class="mt-5 ms-2 fs-3 text-primary text-opacity-50">Pure glam, naturally you.</p>
+</div>
+</section>
+<!-- Our Story -->
+ <section id="story">
+  <div>
+    <h2 class="text-center mt-5 text-primary text-opacity-75 fs-1">Our Story</h2>
+    <img class="float-end me-2" src="./images/girl2.png" alt=".">
+    <br>
+    <p class="mt-5 ms-2"> AURIELLE, beauty is more than just appearance – it is a celebration of self, confidence, and individuality. Inspired by nature’s purity and timeless elegance, we set out on a journey to create products that not only enhance your natural glow but also nurture your skin with care.
+<br>
+<br>
+    From our carefully chosen ingredients to our cruelty-free philosophy, every detail of AURIELLE reflects our belief that true beauty comes from harmony – between science and nature, self-care and self-love.
+<br>
+<br>
+    What began as a dream to craft clean, luxurious beauty essentials has grown into a brand trusted by those who seek authenticity, quality, and a touch of everyday radiance. With AURIELLE, you’re not just wearing makeup – you’re embracing a lifestyle of elegance, confidence, and conscious beauty.
+<br>
+<br>
+    It's Pure Glam,Naturally You.</p>
+  </div>
+ </section>
+ <!-- shop -->
+  <section id="shop">
+  <div class="container my-5">
+  <h2 class="text-center mt-5 mb-5 text-primary text-opacity-75 fs-1">SHOP</h2>
+
+  <div class="row g-4">
+    <!-- Product Card 1 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s1" class="card-img-top" alt="Product 1">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Hydrating Sunscreen SPF 50+ PA++++</h6>
+          <p class="card-text text-muted">For all skin types</p>
+          <h5>₹ 595</h5>
+          <button class="btn btn-cart text-dark ">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 2 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s2" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Intense Moisturizer With Ceramides</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 3 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s3" class="card-img-top" alt="Product 3">
+        <div class="card-body text-center">
+          <h6 class="card-title">Hyaluronic & Ceramides Hydrating Face Serum</h6>
+          <p class="card-text text-muted">Hydrating protection</p>
+          <h5>₹ 545</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 4 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s4" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Blueberry Hydrate Barrier Repair Rice Water Toner</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 5 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/p5" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Moisturizer (Hyaluronic + Ceramides)</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 6 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/n1" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">12% Barrier Boost Serum (Hyaluronic + Ceramides)</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 7 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/p7" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">72HR Hydrating Gel Moisturizer + Probiotics</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 8 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/p8" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Gentle Hydrating Face Wash</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 9 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s9" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Deep Pore Clean Foaming Face Wash</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 10 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s10" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">All Day Hydration CTM Essentials</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 11 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s11" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Oil-Free Moisturizer with Ceramides</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 12 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s12" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Blueberry Hydrate Barrier Repair Milk Face Toner</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- offers -->
+ <section id="offer">
+  <div class="container offer-section">
+    <div class="section-title fs-1 text-primary text-opacity-75">
+      OFFERS
+    </div>
+
+    <div class=" row offer-card" >
+      <!-- Left Part -->
+      <div class="col-md-4 offer-left text-primary fs-5">
+        <h5>Combo Offer at just Rs.1999</h5>
+        <p>(Blueberry 12% Barrier Boost Serum + Barrier Repair Moisturizer + Barrier Repair Sunscreen + 72HR Hydrating Gel)</p>
+        <button class="offer-btn">SHOP NOW</button>
+      </div>
+
+      <!-- Right Part -->
+      <div class="col-md-8 offer-right">
+        <img src="./images/offer1.png" alt="Offer Banner">
+        
+      </div>
+    </div>
+  </div>
+ </section>
+
+  <section id="offer">
+  <div class="container offer-section">
+    
+
+    <div class="row offer-card">
+      <!-- Left Part -->
+      <div class="col-md-4 offer-left text-primary fs-5">
+        <h5>Combo at 1099/-</h5>
+        <p>All Day Hydration CTM Essentials at just Rs.1099</p>
+        <button class="offer-btn">SHOP NOW</button>
+      </div>
+
+      <!-- Right Part -->
+      <div class="col-md-8 offer-right">
+        <img src="./images/offer2" alt="Offer Banner">
+        
+      </div>
+    </div>
+  </div>
+ </section>
+<!-- skin type -->
+<section id="skinType">
+  <section id="dry">
+    <div class="container my-5">
+  <h2 class="text-center mt-5 mb-5 text-primary text-opacity-75 fs-1">SKIN TYPE</h2>
+   <h2 id="dry" class="text-center mt-5 mb-5 text-primary text-opacity-75 fs-1">DRY</h2>
+
+      <div class="row g-4">
+    <!-- Product Card 1 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s1" class="card-img-top" alt="Product 1">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Hydrating Sunscreen SPF 50+ PA++++</h6>
+          <p class="card-text text-muted">For all skin types</p>
+          <h5>₹ 595</h5>
+          <button class="btn btn-cart text-dark ">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 2 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s2" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Intense Moisturizer With Ceramides</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 3 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s3" class="card-img-top" alt="Product 3">
+        <div class="card-body text-center">
+          <h6 class="card-title">Hyaluronic & Ceramides Hydrating Face Serum</h6>
+          <p class="card-text text-muted">Hydrating protection</p>
+          <h5>₹ 545</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 4 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s4" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Blueberry Hydrate Barrier Repair Rice Water Toner</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- oily -->
+    <section id="oily">
+    <div class="container my-5">
+   <h2 id="dry" class="text-center mt-5 mb-5 text-primary text-opacity-75 fs-1">OILY</h2>
+
+      <div class="row g-4">
+   <!-- Product Card 5 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/p5" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Moisturizer (Hyaluronic + Ceramides)</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 6 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/n1" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">12% Barrier Boost Serum (Hyaluronic + Ceramides)</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 7 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/p7" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">72HR Hydrating Gel Moisturizer + Probiotics</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 8 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/p8" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Gentle Hydrating Face Wash</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+<!-- combination -->
+    <section id="combination">
+    <div class="container my-5">
+   <h2 id="dry" class="text-center mt-5 mb-5 text-primary text-opacity-75 fs-1">COMBINATION</h2>
+
+      <div class="row g-4">
+   <!-- Product Card 9 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s9" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Deep Pore Clean Foaming Face Wash</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 10 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s10" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">All Day Hydration CTM Essentials</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 11 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s11" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Barrier Repair Oil-Free Moisturizer with Ceramides</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 12 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card">
+        <img src="./images/s12" class="card-img-top" alt="Product 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Blueberry Hydrate Barrier Repair Milk Face Toner</h6>
+          <p class="card-text text-muted">Available in 6 shades</p>
+          <h5>₹ 625</h5>
+          <button class="btn btn-cart text-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+  </section>
+</section>
+<!-- footer -->
+  <footer class="bg-light text-dark pt-5 pb-3">
+    <div class="container">
+      <div class="row text-start">
+
+        <!-- Column 1 -->
+        <div class="col-md-3 mb-3">
+          <h6 class="fw-bold">Know Us Better</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">FAQ</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="col-md-3 mb-3">
+          <h6 class="fw-bold">Help</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Contact Us</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Our Policies</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Terms & Conditions</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Terms Of Service</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="col-md-3 mb-3">
+          <h6 class="fw-bold">Also Available On</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Amazon</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Flipkart</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Myntra</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Nykaa</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Purplle</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="col-md-3 mb-3">
+          <h6 class="fw-bold">Follow Us</h6>
+          <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-twitter"></i></a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Line -->
+      <div class="text-center mt-4">
+        <small>Aurielle 2025 Ltd. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</html>
